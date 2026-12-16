@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Capivara Decoder CW
+GenericName=Decodificador de CW
+Comment=Decodifica código Morse (CW) recebido pela placa de som
+Exec=capivara-decoder-cw %f
+Icon=capivara-decoder-cw
+Terminal=false
+Categories=AudioVideo;Audio;HamRadio;
+Keywords=CW;Morse;radioamador;decodificador;
+MimeType=audio/x-wav;audio/wav;

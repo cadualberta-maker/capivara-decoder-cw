@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+instalador/build/
+linux/build/
+*.AppImage
+*.deb
+*-Instalador.exe
+gravacoes_reais/
+*.log
+exemplo_cascata.png
