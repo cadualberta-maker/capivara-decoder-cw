@@ -1,0 +1,11 @@
+#!/bin/sh
+# Lançador do Capivara Decoder CW (AppImage / .deb)
+HERE="$(dirname "$(readlink -f "$0")")"
+export CAPIVARA_PORTAUDIO="$HERE/usr/conda/lib/libportaudio.so"
+# libxcb-cursor de reserva, só se o sistema não tiver (Qt precisa dela no X11)
+if ! /sbin/ldconfig -p 2>/dev/null | grep -q 'libxcb-cursor.so.0'; then
+    export LD_LIBRARY_PATH="$HERE/usr/lib-reserva${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+fi
+export PYTHONNOUSERSITE=1
+unset PYTHONHOME PYTHONPATH
+exec "$HERE/usr/conda/bin/python3" -s -E "$HERE/usr/app/capivara_cw.py" "$@"
