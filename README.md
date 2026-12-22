@@ -91,7 +91,7 @@ gravações reais de banda e sinais QRP sintéticos:
 Requer Python 3.10 ou mais novo.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/capivara-decoder-cw.git
+git clone https://github.com/cadualberta-maker/capivara-decoder-cw.git
 cd capivara-decoder-cw
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt      # Windows: .venv\Scripts\pip ...

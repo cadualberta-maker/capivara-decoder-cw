@@ -92,7 +92,7 @@ real on-air recordings and synthetic QRP signals:
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/YOUR-USER/capivara-decoder-cw.git
+git clone https://github.com/cadualberta-maker/capivara-decoder-cw.git
 cd capivara-decoder-cw
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt      # Windows: .venv\Scripts\pip ...
