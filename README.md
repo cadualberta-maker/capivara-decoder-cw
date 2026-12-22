@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/badge/baixar-v1.2.2-2ee6a6?style=for-the-badge"></a>
+  <a href="https://antenaativa.com.br/decodificador-de-cw-capivara/"><img alt="AntenaAtiva.com.br" src="https://img.shields.io/badge/p%C3%A1gina_oficial-AntenaAtiva.com.br-C2410C?style=for-the-badge"></a>
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-AppImage%20%7C%20.deb-f7c600?style=for-the-badge&logo=linux&logoColor=black">
   <img alt="Licença comercial" src="https://img.shields.io/badge/licen%C3%A7a-comercial-ffbf3c?style=for-the-badge">
@@ -19,6 +20,8 @@
 Ligue o rádio na placa de som, clique no sinal e leia o texto. Os indicativos
 aparecem destacados, conferidos no Super Check Partial, e com um clique vão para o
 N1MM Logger+.
+
+🌐 **Página oficial:** [antenaativa.com.br/decodificador-de-cw-capivara](https://antenaativa.com.br/decodificador-de-cw-capivara/)
 
 O programa foi escrito do zero, em Python, e não usa código de nenhum outro skimmer.
 
@@ -56,7 +59,7 @@ O programa foi escrito do zero, em Python, e não usa código de nenhum outro sk
 | **Linux (qualquer)** | `CapivaraDecoderCW-1.2.2-x86_64.AppImage` | `chmod +x` e abrir |
 | **Ubuntu / Debian / Mint** | `capivara-decoder-cw_1.2.2_amd64.deb` | `sudo apt install ./capivara-decoder-cw_1.2.2_amd64.deb` |
 
-Baixe os arquivos na página **[Releases](../../releases/latest)**.
+Baixe os arquivos na página **[Releases](../../releases/latest)** ou na **[página oficial do Capivara no AntenaAtiva.com.br](https://antenaativa.com.br/decodificador-de-cw-capivara/)**, que tem o manual completo, vídeos e novidades.
 
 ## 📖 Manual
 
